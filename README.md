@@ -33,6 +33,7 @@
 - [muxt](https://github.com/hajhosein/muxt) `A Next.js + MUI v5 starter to start your project faster`
 - [next-sass-starter](https://github.com/colbyfayock/next-sass-starter) - [demo](https://next-sass-starter.vercel.app/)
 - [nextjs-with-locomotive-scroll-example](https://github.com/BrunoS3D/nextjs-with-locomotive-scroll-example) - [demo](https://nextjs-with-locomotive-scroll-example.vercel.app/)
+- [motiontemplatehub-scroll-starter](https://github.com/monojkumar2001/motiontemplatehub-scroll-starter) `Free Next.js scroll-reveal starter component with demo landing section, respects prefers-reduced-motion, no animation library required`
 - [use-next-blurhash-hook-example](https://github.com/BrunoS3D/use-next-blurhash-hook-example) - [demo](https://use-next-blurhash.vercel.app/) ++
 - [next-cache-effective-pages](https://github.com/bmstefanski/next-cache-effective-pages) - [demo](https://next-cache-effective-pages.vercel.app/test.txt?userId=42)
 - [nextjs-multiauthor-blog-starter](https://github.com/domhabersack/nextjs-multiauthor-blog-starter)
